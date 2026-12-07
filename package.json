@@ -1,6 +1,6 @@
 {
   "name": "bank-desktop-root",
-  "version": "1.0.2",
+  "version": "1.0.6",
   "description": "Root scripts for Bank Manager desktop app (Electron + React + ASP.NET + SQLite)",
   "private": true,
   "scripts": {
