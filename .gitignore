@@ -16,6 +16,10 @@ graphify-out/
 !.agent/rules/
 .demovie
 
+# Generated Brag videos and project files
+/brag-output/
+/brag-output-[0-9]*/
+
 # Build, local data, and secrets
 dist/
 dist-web/
